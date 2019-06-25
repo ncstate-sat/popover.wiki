@@ -1,6 +1,6 @@
 To publish new releases
 
-1. Check out a branch and edit package version and add changelog entry
+1. Check out a branch and edit package version and add and entry in `CHANGELOG.md`
 2. Run `npm install` again to update package-lock.json
 3. Open PR and merge into `master`
 4. `git checkout master && git pull origin master``
